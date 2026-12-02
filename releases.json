@@ -4,12 +4,12 @@
     "teacher": {
       "display_name": "MWISECO Teachers",
       "application_id": "tz.co.mwiseco.teachers",
-      "latest_version": "1.0.17",
-      "version_code": 17,
-      "apk_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/download/teacher-v1.0.17/mwiseco-teachers-v1.0.17.apk",
-      "release_notes_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/tag/teacher-v1.0.17",
+      "latest_version": "1.0.19",
+      "version_code": 19,
+      "apk_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/download/teacher-v1.0.19/mwiseco-teachers-v1.0.19.apk",
+      "release_notes_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/tag/teacher-v1.0.19",
       "mandatory": false,
-      "release_tag": "teacher-v1.0.17"
+      "release_tag": "teacher-v1.0.19"
     },
     "secretary": {
       "display_name": "MWISECO Secretary",
