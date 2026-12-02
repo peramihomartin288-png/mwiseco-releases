@@ -4,22 +4,22 @@
     "teacher": {
       "display_name": "MWISECO Teachers",
       "application_id": "tz.co.mwiseco.teachers",
-      "latest_version": "1.0.30",
-      "version_code": 30,
-      "apk_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/download/teacher-v1.0.30/mwiseco-teachers-v1.0.30.apk",
-      "release_notes_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/tag/teacher-v1.0.30",
+      "latest_version": "1.0.33",
+      "version_code": 33,
+      "apk_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/download/teacher-v1.0.33/mwiseco-teachers-v1.0.33.apk",
+      "release_notes_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/tag/teacher-v1.0.33",
       "mandatory": false,
-      "release_tag": "teacher-v1.0.30",
-      "target_apk_sha256": "354feb1f3b90310acefe71a20b8134916bf553ecdc74c739a20eafbdb7a2d9e6",
-      "target_apk_size": 11145009,
+      "release_tag": "teacher-v1.0.33",
+      "target_apk_sha256": "773a842adcfba77d06ebcfe2f6229eba2dcaf5a36516371b9517e3626f038122",
+      "target_apk_size": 11145019,
       "patch": {
         "from_version_code": null,
-        "old_apk_sha256": "d2ce8baf8f80a5625694ec430c129c8f67e946d688d8716fbf84d226cc279e2d",
-        "patch_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/download/teacher-v1.0.30/mwiseco-teachers-v1.0.30-from-1.0.25.patch",
-        "patch_sha256": "caa0e647bdb0914722c965859c2e4a892320c96d36b06f47f247da63228299f9",
-        "patch_size": 3077509,
-        "target_apk_sha256": "354feb1f3b90310acefe71a20b8134916bf553ecdc74c739a20eafbdb7a2d9e6",
-        "target_apk_size": 11145009
+        "old_apk_sha256": "354feb1f3b90310acefe71a20b8134916bf553ecdc74c739a20eafbdb7a2d9e6",
+        "patch_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/download/teacher-v1.0.33/mwiseco-teachers-v1.0.33-from-1.0.30.patch",
+        "patch_sha256": "ac48f05be1ff77a06f349b90976e688ed2f1b6af082811e541596343dba3699a",
+        "patch_size": 2949174,
+        "target_apk_sha256": "773a842adcfba77d06ebcfe2f6229eba2dcaf5a36516371b9517e3626f038122",
+        "target_apk_size": 11145019
       }
     },
     "secretary": {
