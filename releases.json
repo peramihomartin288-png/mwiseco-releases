@@ -4,12 +4,23 @@
     "teacher": {
       "display_name": "MWISECO Teachers",
       "application_id": "tz.co.mwiseco.teachers",
-      "latest_version": "1.0.25",
-      "version_code": 25,
-      "apk_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/download/teacher-v1.0.25/mwiseco-teachers-v1.0.25.apk",
-      "release_notes_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/tag/teacher-v1.0.25",
+      "latest_version": "1.0.30",
+      "version_code": 30,
+      "apk_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/download/teacher-v1.0.30/mwiseco-teachers-v1.0.30.apk",
+      "release_notes_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/tag/teacher-v1.0.30",
       "mandatory": false,
-      "release_tag": "teacher-v1.0.25"
+      "release_tag": "teacher-v1.0.30",
+      "target_apk_sha256": "354feb1f3b90310acefe71a20b8134916bf553ecdc74c739a20eafbdb7a2d9e6",
+      "target_apk_size": 11145009,
+      "patch": {
+        "from_version_code": null,
+        "old_apk_sha256": "d2ce8baf8f80a5625694ec430c129c8f67e946d688d8716fbf84d226cc279e2d",
+        "patch_url": "https://github.com/peramihomartin288-png/mwiseco-releases/releases/download/teacher-v1.0.30/mwiseco-teachers-v1.0.30-from-1.0.25.patch",
+        "patch_sha256": "caa0e647bdb0914722c965859c2e4a892320c96d36b06f47f247da63228299f9",
+        "patch_size": 3077509,
+        "target_apk_sha256": "354feb1f3b90310acefe71a20b8134916bf553ecdc74c739a20eafbdb7a2d9e6",
+        "target_apk_size": 11145009
+      }
     },
     "secretary": {
       "display_name": "MWISECO Secretary",
